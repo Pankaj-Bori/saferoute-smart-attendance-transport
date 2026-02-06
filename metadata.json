@@ -1,0 +1,7 @@
+{
+  "name": "SafeRoute: Smart Attendance & Transport",
+  "description": "A comprehensive Admin Dashboard for School Safety. Features real-time bus tracking simulation, AI-powered attendance insights, and emergency parent communication tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
